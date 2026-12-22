@@ -1,6 +1,6 @@
 pondpals 1
-version=2
-size=5198128
-sha256=fe01b8c3b4d2f865a85943395cc7b9d408803c087c42b657412aa3c4c6476d3f
-url=https://github.com/aidancuff123/pond-pals-updates/releases/download/v2/pondpals.bin
-news=A little polish: easier to see at night, calmer days
+version=3
+size=5198640
+sha256=1be9ada52410b4a58f7fd5a7d6abf000033bcf6ba437883bb687b75b628878a0
+url=https://github.com/aidancuff123/pond-pals-updates/releases/download/v3/pondpals.bin
+news=Updates now arrive without a flicker
